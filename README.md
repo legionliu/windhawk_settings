@@ -2,6 +2,7 @@
 windhawk settings for personal usage.
 ## Windows 11 Taskbar Styler
 | Option | key | Value |
+| --- | --- | --- |
 | Theme | None | |
 | Control styles | Target | Styles |
 | - | `Taskbar.TaskbarFrame > Grid#RootGrid > Taskbar.TaskbarBackground > Grid > Rectangle#BackgroundFill` | `Visibility=Collapsed` |
