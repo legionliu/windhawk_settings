@@ -1,18 +1,27 @@
 # windhawk_settings
 windhawk settings for personal usage.
 ## Windows 11 Taskbar Styler
-| Option | key | Value |
-| --- | --- | --- |
-| Theme | None | |
-| Control styles | Target | Styles |
-| - | `Taskbar.TaskbarFrame > Grid#RootGrid > Taskbar.TaskbarBackground > Grid > Rectangle#BackgroundFill` | `Visibility=Collapsed` |
-| - | `Rectangle#BackgroundStroke` | `Visibility=Collapsed` |
-| - | `SystemTray.OmniButton` | `Background:=<WindhawkBlur BlurAmount="18" TintColor="{ThemeResource SystemAccentColorDark1}" TintOpacity="0.5"/>` |
+
+``` yaml
+theme: ''
+styleConstants:
+  - ''
+controlStyles:
+  - target: Taskbar.TaskbarFrame > Grid#RootGrid > Taskbar.TaskbarBackground > Grid > Rectangle#BackgroundFill
+    styles:
+      - Visibility=Collapsed
+  - target: Rectangle#BackgroundStroke
+    styles:
+      - Visibility=Collapsed
+themeResourceVariables:
+  - ''
+clickThroughTaskbar: 0
+xamlDiagnosticsHandling: alert
+```
+
 ## Mod list
 - Better file sizes in Explorer details
-- Disable grouping on the taskbar
 - Disable Taskbar Thumbnails
-- Invisible Window Borders
 - Middle click to close on the taskbar
 - Start button always on the left
 - Taskbar Auto-Hide Instant Show
